@@ -1,2 +1,33 @@
-*.db
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# Testing cache
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+
+# Temporary source code exports
+source_code*.txt
+
+# IDE settings
+.vscode/
+.idea/
+# Temporary development tests
+test_*_temp.py
+test_security.py
+
+# Source code exports
+source_code*.txt
